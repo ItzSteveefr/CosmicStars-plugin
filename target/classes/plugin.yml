@@ -1,0 +1,23 @@
+name: CosmicStarPlugin
+version: 1.3.0
+main: com.cosmicstar.CosmicStarPlugin
+api-version: '1.21'
+description: Powerful craftable Stars with unique abilities for Minecraft SMP
+author: CosmicDev
+load: STARTUP
+
+commands:
+  star-recipes:
+    description: Open the Star Recipes GUI
+    usage: /star-recipes
+    aliases: [stars, starrecipes]
+  cosmic-test:
+    description: Testing command for OPs (requires code)
+    usage: /cosmic-test
+    permission: cosmicstar.test
+    aliases: [ctest, cosmictest]
+
+permissions:
+  cosmicstar.test:
+    description: Allows access to the /cosmic-test command
+    default: op

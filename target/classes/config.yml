@@ -1,0 +1,155 @@
+# ================================================
+# Cosmic Star Plugin Configuration v1.3
+# ================================================
+
+# Enable or disable individual stars
+stars:
+  fire:
+    enabled: true
+  nature:
+    enabled: true
+  wind:
+    enabled: true
+  water:
+    enabled: true
+  light:
+    enabled: true
+  shadow:
+    enabled: true
+
+# ================================================
+# Testing System
+# ================================================
+testing:
+  code: "7291"
+
+# ================================================
+# Cooldowns (in seconds)
+# ================================================
+cooldowns:
+  # Primary Abilities
+  fire-fireball: 30
+  nature-heart-overflow: 1200
+  wind-flight: 60
+  light-sun-grasp: 600
+  shadow-soldiers: 600
+  
+  # Context-Sensitive Abilities (v1.3)
+  fire-combustion-nova: 30
+  nature-entangling-roots: 20
+  wind-gale-blast: 15
+  water-hydro-shield: 60
+  light-solar-flare: 45
+  shadow-void-step: 25
+
+# ================================================
+# Primary Ability Settings
+# ================================================
+abilities:
+  heart-overflow:
+    extra-hearts: 4
+    duration: 60
+  
+  wind-flight:
+    duration: 8
+    launch-power: 2.0
+  
+  sun-grasp:
+    fire-ticks: 200
+    bonus-damage: 8
+  
+  water-cushion:
+    min-fall-distance: 5
+
+  shadow:
+    soldier-count: 5
+    soldier-duration: 60
+
+# ================================================
+# Context-Sensitive Abilities (v1.3)
+# ================================================
+context-abilities:
+  
+  # 🔥 Fire Star - Combustion Nova
+  combustion-nova:
+    enabled: true
+    crit-count: 3           # Consecutive crits required
+    crit-window: 5          # Seconds before counter resets
+    knockback-power: 1.5    # How far targets are blasted
+    aoe-radius: 5           # Radius of effect
+    damage: 4               # Damage to affected enemies
+    fire-duration: 100      # Fire ticks (100 = 5 seconds)
+  
+  # 🌿 Nature Star - Entangling Roots
+  entangling-roots:
+    enabled: true
+    attack-duration: 4      # Seconds of sustained attacks required
+    max-distance: 6         # Max distance from target
+    root-duration: 60       # Root effect ticks (60 = 3 seconds)
+    slowness-level: 4       # Slowness V (0-indexed)
+  
+  # 🌪 Wind Star - Gale Blast
+  gale-blast:
+    enabled: true
+    projectile-count: 2     # Projectiles to deflect
+    deflect-window: 6       # Seconds window
+    knockback-power: 1.2    # Cone knockback force
+    cone-angle: 60          # Degrees of cone width
+    cone-range: 8           # Range of knockback cone
+  
+  # 🌊 Water Star - Hydro Shield
+  hydro-shield:
+    enabled: true
+    health-threshold: 0.4   # Triggers at 40% health
+    resistance-duration: 200 # Ticks (200 = 10 seconds)
+    attacker-slow-duration: 40 # Ticks (40 = 2 seconds)
+  
+  # 🌟 Light Star - Solar Flare
+  solar-flare:
+    enabled: true
+    sunlight-duration: 5    # Seconds in sunlight required
+    effect-radius: 10       # Radius of pulse
+    blindness-duration: 40  # Ticks (40 = 2 seconds)
+    glowing-duration: 100   # Ticks (100 = 5 seconds)
+  
+  # 🌑 Shadow Star - Void Step
+  void-step:
+    enabled: true
+    stealth-duration: 6     # Seconds unseen required
+    blink-distance: 8       # Blocks to teleport
+    speed-duration: 40      # Ticks (40 = 2 seconds)
+    speed-level: 1          # Speed II (0-indexed)
+
+# ================================================
+# Crafting Recipes
+# ================================================
+recipes:
+  fire:
+    row1: ["NETHERITE_INGOT", "NETHER_STAR", "NETHERITE_INGOT"]
+    row2: ["BLAZE_ROD", "DRAGON_BREATH", "BLAZE_ROD"]
+    row3: ["MAGMA_BLOCK", "ANCIENT_DEBRIS", "MAGMA_BLOCK"]
+  
+  nature:
+    row1: ["ENCHANTED_GOLDEN_APPLE", "NETHER_STAR", "ENCHANTED_GOLDEN_APPLE"]
+    row2: ["SPORE_BLOSSOM", "BEACON", "SPORE_BLOSSOM"]
+    row3: ["MOSS_BLOCK", "TOTEM_OF_UNDYING", "MOSS_BLOCK"]
+  
+  wind:
+    row1: ["ELYTRA", "NETHER_STAR", "ELYTRA"]
+    row2: ["PHANTOM_MEMBRANE", "END_CRYSTAL", "PHANTOM_MEMBRANE"]
+    row3: ["SHULKER_SHELL", "DIAMOND_BLOCK", "SHULKER_SHELL"]
+  
+  water:
+    row1: ["HEART_OF_THE_SEA", "NETHER_STAR", "HEART_OF_THE_SEA"]
+    row2: ["TRIDENT", "CONDUIT", "TRIDENT"]
+    row3: ["NAUTILUS_SHELL", "PRISMARINE_BRICKS", "NAUTILUS_SHELL"]
+  
+  light:
+    row1: ["END_ROD", "NETHER_STAR", "END_ROD"]
+    row2: ["GLOWSTONE", "END_CRYSTAL", "GLOWSTONE"]
+    row3: ["SEA_LANTERN", "GOLD_BLOCK", "SEA_LANTERN"]
+  
+  shadow:
+    row1: ["WITHER_SKELETON_SKULL", "NETHER_STAR", "WITHER_SKELETON_SKULL"]
+    row2: ["CRYING_OBSIDIAN", "DRAGON_EGG", "CRYING_OBSIDIAN"]
+    row3: ["SOUL_SAND", "NETHERITE_BLOCK", "SOUL_SAND"]
